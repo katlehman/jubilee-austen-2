@@ -1,0 +1,237 @@
+/****** Global Styles ******/
+body {
+    color: #5E5D5E;
+    font-family: "Source Sans 3", sans-serif;
+}
+
+.content-wrapper {
+    width: 1200px;
+    margin: 0 auto;
+    overflow: auto;
+}
+
+/****** Header Styles ******/
+.homepage-header {
+    background: url("../img/full-background.png"), #F9EFEF;
+    background-position: center;
+    background-size: cover;
+    height: 800px;
+}
+
+header h1 {
+    color: #7B7E54;
+    float: left;
+    font-family: Lora, serif;
+    font-size: 30px;
+    padding: 65px 0 65px 25px;
+    width: 300px;
+}
+
+header nav {
+    float: right;
+    padding: 75px 25px 75px 0;
+    text-align: right;
+    width: 800px;
+}
+
+header nav ul li {
+    display: inline-block;
+
+}
+
+header nav ul li a {
+    color: #727172;
+    font-size: 18px;
+    font-weight: 800;
+    padding-left: 50px;
+    text-decoration: underline;
+    text-transform: uppercase;
+
+}
+
+header h2 {
+    clear: both;
+    color: #817F80;
+    font-family: Lora, serif;
+    font-size: 72px;
+    line-height: 80px;
+    padding: 20px 0 20px 25px;
+    width: 1000px;
+}
+
+/****** About Styles ******/
+#about .content-wrapper {
+    padding: 80px 0;
+}
+
+#about h2 {
+    font-family: Lora, serif;
+    font-size: 36px;
+    padding-left: 50px;
+}
+
+#about p {
+    float: left;
+    font-size: 20px;
+    line-height: 40px;
+    padding: 0 50px;
+    width: 500px;
+}
+
+/****** Skill Styles ******/
+#skills {
+    background: #F5F5F5;
+    text-align: center;
+}
+
+#skills .content-wrapper {
+    padding: 115px 0;
+}
+
+#skills .skills-list {
+    float: left;
+    padding: 0 50px;
+    width: 300px;
+}
+
+#skills h2 {
+    font-family: Lora, serif;
+    font-size: 36px;
+    padding-bottom: 40px;
+}
+
+#skills .skills-list h3 {
+    font-size: 24px;
+    line-height: 36px;
+    margin: 30px 0 20px 0;
+}
+
+#skills .skills-list p {
+    font-size: 20px;
+    line-height: 40px;
+    text-align: left;
+}
+
+/****** Contact Styles ******/
+#contact {
+    background: #F9E9E9;
+}
+
+#contact .content-wrapper {
+    padding: 110px 0;
+}
+
+#contact .contact-image {
+    float: left;
+    width: 600px;
+}
+
+#contact .contact-image #con-image {
+    border: 5px solid white;
+    height: 300px;
+    margin: 0 50px;
+    width: 450px;
+}
+
+#contact .contact-info {
+    float: left;
+    margin: 0 auto;
+    padding-left: 100px;
+    width: 500px;
+}
+
+#contact .contact-info h2 {
+    font-family: Lora, serif;
+    font-size: 36px;
+    font-weight: 600;
+    margin: 30px 0;
+}
+
+#contact .contact-info h3 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36px;
+}
+
+#contact .contact-info #email-header {
+    margin-bottom: 5px;
+}
+
+#contact .contact-info #envelope {
+    padding-right: 10px;
+}
+
+#contact .contact-info a {
+    color: #5E5D5E;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36px;
+    text-decoration: none;
+}
+
+#contact .contact-info #socialmedia-header {
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+#contact .contact-info ul {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+#contact .contact-info ul li {
+    display: inline-block;
+}
+
+#contact .contact-info ul img {
+    padding-right: 40px;
+}
+
+/****** Projects Page Styles ******/
+
+/****** Projects Page Header Styles ******/
+.projects-header {
+    background: #F9EFEF;
+    background-position: center;
+    background-size: cover;
+}
+
+/****** Projects Page Projects Section Styles ******/
+#projects-section {
+    background: #F5F5F5;
+    text-align: center;
+}
+
+#projects-section .content-wrapper {
+    padding: 115px 0;
+}
+
+#projects-section .projects-list {
+    float: left;
+    padding: 0 50px;
+    width: 300px;
+}
+
+#projects-section h2 {
+    font-family: Lora, serif;
+    font-size: 36px;
+    padding-bottom: 40px;
+}
+
+#projects-section .projects-list img {
+    width: 300px;
+    height: auto;
+}
+
+#projects-section .projects-list h3 {
+    font-size: 24px;
+    line-height: 36px;
+    margin: 30px 0 20px 0;
+}
+
+#projects-section .projects-list p {
+    font-size: 20px;
+    line-height: 40px;
+    text-align: left;
+}
